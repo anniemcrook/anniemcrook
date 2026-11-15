@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I'm a first year Computer Science undergrad getting started on GitHub.
+I'm a Computer Science undergrad getting started on GitHub.
 I'm currently working on building my portfolio and looking for more opportunities to learn and work on my skills.
 
 <!--
